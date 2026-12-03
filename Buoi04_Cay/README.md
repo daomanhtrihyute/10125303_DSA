@@ -1,4 +1,5 @@
 # Buổi 04 – Cây nhị phân
+Họ tên: Đào Mạnh Trí - MSV: 10125303
 
 Chương trình C# dạng console, gom các bài tập về **cây nhị phân / cây nhị phân tìm kiếm** (Chương 6) vào một menu duy nhất, chia hai phần: **Bài tập áp dụng (1–8)** (mục 6.7.2) và **Bài tập tự thực hành (3–8)** (mục 4.3), đánh số đúng như trong sách.
 
